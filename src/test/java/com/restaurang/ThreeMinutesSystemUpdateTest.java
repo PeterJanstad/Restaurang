@@ -9,7 +9,7 @@ import org.junit.jupiter.api.Test;
 
 public class ThreeMinutesSystemUpdateTest {
    
-
+// Test av att systemet uppdateras var 3:je minut. Krav 2
     @Test 
     // Koden är AI skriven för att få ett fungerande exmpel där vad som händer. 
     void ThreeMinutesUpdate(){
@@ -42,6 +42,7 @@ public class ThreeMinutesSystemUpdateTest {
         }
 
     }
+    // Test av bord blir ledigt efter 15 minuter Krav 1
     @Test
      
     void tableGetsFreAfterFitheenMinutes(){

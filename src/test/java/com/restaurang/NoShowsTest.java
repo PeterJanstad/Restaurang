@@ -11,6 +11,7 @@ import org.junit.jupiter.api.Test;
 
 public class NoShowsTest {
 
+    // Test av att bordet blir ledigt om en kund inte blir incheckad. Krav 7 och 1
 @Test
 
 void CustomerDoseNotCome(){
